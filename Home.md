@@ -9,4 +9,4 @@ In this icp I have learnt
 4) I learnt making commits and pushing the code.
 5) I learnt creating branches and raising pull requests.
 
-![](WebSpring2022/ICP1/images/image1)
+![](WebSpring2022/ICP1/images/image1.png)
