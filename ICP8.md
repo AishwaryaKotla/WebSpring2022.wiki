@@ -13,20 +13,20 @@ screen when clicked.
 
 The first page which had username, password text box fields and the login button
 
-![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img2.png)
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img1.png)
 
 When user enters wrong username and password, an alert is shown
 
-https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img2.png
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img2.png)
 
 On the username and password match you will be redirected to the next screen which has a signout button to navigate back to the first screen.
 
-https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img3.png
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img3.png)
 
 Below screen shot is the logic which validates the credentials and redirect to the second page.
 
-https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img4.png
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img4.png)
 
 The below screen shot has the logic which redirects back to the main login page on clicking signout button.
 
-https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img5.png
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img5.png)
