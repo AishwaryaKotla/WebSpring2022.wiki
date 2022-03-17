@@ -13,7 +13,7 @@ screen when clicked.
 
 The first page which had username, password text box fields and the login button
 
-![](The below screen shot has the logic which redirects back to the main login page on clicking signout button.)
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP8/Documentation%20and%20outputs/img2.png)
 
 When user enters wrong username and password, an alert is shown
 
