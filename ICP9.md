@@ -60,3 +60,18 @@ am sending to my partners email address as we usually send in the email app.
 This the Email received finally after Placing the Order
 
 ![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP9/DocumentationAndScreenshots/img8.png)
+<br/><br/>
+Code Part
+The below screen shot has the checkbox event Listener
+<br/><br/>
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP9/DocumentationAndScreenshots/img9.png)
+<br/><br/>
+The Summary and SendEmail methods have the main logic to view summary and
+in sending the email
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP9/DocumentationAndScreenshots/img10.png)
+<br/><br/>
+This code is related to creating the order in order for us to view it.
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP9/DocumentationAndScreenshots/img11.png)
+<br/><br/>
+![](https://github.com/AishwaryaKotla/WebSpring2022/blob/main/MobilePart/ICP9/DocumentationAndScreenshots/img12.png)
+
